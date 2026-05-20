@@ -1,0 +1,16 @@
+{
+  "gan": {
+    "batch_size": 256,
+    "d_hidden": 1285,
+    "d_lr": 0.0004734694647223112,
+    "epoch": 247,
+    "g_hidden": 1568,
+    "g_lr": 7.123315624106868e-05,
+    "label_smoothing": 0.02564720636789497,
+    "nonneg": "softmax",
+    "nonneg_correct": 4.2573372752484815,
+    "relu_restrict": 0.6231248945724781
+  },
+  "seed": 44,
+  "threshold": 4.651047954904967
+}
